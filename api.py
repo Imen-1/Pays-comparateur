@@ -12,7 +12,7 @@ def indicateur(code, indicateur):
         if len(data) > 1 and data[1]:
             return data[1][0]["value"] or 0
     return 0
-def chercher_pays(code):
+def chercher(code):
     code = code.upper()
     try:
         lien = url + "/country/" + code

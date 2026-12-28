@@ -1,1 +1,30 @@
-
+[
+    {
+        "nom": "Afghanistan",
+        "code": "AF",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "population": 43844111,
+        "superficie": 652870
+    },
+    {
+        "nom": "Tunisia",
+        "code": "TN",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "population": 12348573,
+        "superficie": 163610
+    },
+    {
+        "nom": "France",
+        "code": "FR",
+        "region": "Europe & Central Asia",
+        "population": 68997455,
+        "superficie": 606410
+    },
+    {
+        "nom": "Algeria",
+        "code": "DZ",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "population": 47435312,
+        "superficie": 2381740
+    }
+]
